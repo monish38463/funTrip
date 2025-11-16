@@ -1,0 +1,280 @@
+[
+  {
+    "id": 1,
+    "title": "Mountain Peak Adventure",
+    "category": "Outdoors",
+    "rating": 4.8,
+    "reviews": 234,
+    "location": "Himalayas, India",
+    "image": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=800",
+    "banner": "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=1200",
+    "description": "Experience breathtaking views and challenging trails in the heart of the Himalayas. Perfect for adventure seekers.",
+    "highlights": [
+      "Scenic mountain trails",
+      "Camping under the stars",
+      "Wildlife spotting",
+      "Photography opportunities"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+      "https://images.unsplash.com/photo-1464822759844-d150ad2996e3?w=600",
+      "https://images.unsplash.com/photo-1469474968028-56623f02e42e?w=600"
+    ],
+    "price": "From $150 per person"
+  },
+  {
+    "id": 2,
+    "title": "Coastal Food Tour",
+    "category": "Food",
+    "rating": 4.6,
+    "reviews": 189,
+    "location": "Goa, India",
+    "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=800",
+    "banner": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=1200",
+    "description": "Discover authentic coastal cuisine with local chefs. Taste traditional dishes and learn cooking secrets.",
+    "highlights": [
+      "Local food markets",
+      "Cooking classes",
+      "Seafood specialties",
+      "Street food tours"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600",
+      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600",
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+    ],
+    "price": "From $45 per person"
+  },
+  {
+    "id": 3,
+    "title": "Ancient Temple Complex",
+    "category": "Culture",
+    "rating": 4.9,
+    "reviews": 456,
+    "location": "Tamil Nadu, India",
+    "image": "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=800",
+    "banner": "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=1200",
+    "description": "Explore centuries-old temples with intricate architecture and rich cultural heritage. A journey through history.",
+    "highlights": [
+      "Historic architecture",
+      "Cultural performances",
+      "Guided tours",
+      "Religious significance"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=600",
+      "https://images.unsplash.com/photo-1539650116574-75c0c6d73a6e?w=600",
+      "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600"
+    ],
+    "price": "Free entry"
+  },
+  {
+    "id": 4,
+    "title": "Crystal Clear Beach",
+    "category": "Water",
+    "rating": 4.7,
+    "reviews": 312,
+    "location": "Andaman Islands, India",
+    "image": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=800",
+    "banner": "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=1200",
+    "description": "Relax on pristine white sand beaches with turquoise waters. Perfect for swimming, snorkeling, and sunbathing.",
+    "highlights": [
+      "Crystal clear waters",
+      "Snorkeling spots",
+      "Beach activities",
+      "Sunset views"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+    ],
+    "price": "From $80 per person"
+  },
+  {
+    "id": 5,
+    "title": "Jungle Safari Experience",
+    "category": "Adventure",
+    "rating": 4.5,
+    "reviews": 278,
+    "location": "Ranthambore, India",
+    "image": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=800",
+    "banner": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=1200",
+    "description": "Get up close with wildlife in their natural habitat. Spot tigers, elephants, and diverse bird species.",
+    "highlights": [
+      "Wildlife spotting",
+      "Expert guides",
+      "Photography tours",
+      "Nature walks"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600",
+      "https://images.unsplash.com/photo-1511497584788-876760111969?w=600",
+      "https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?w=600"
+    ],
+    "price": "From $120 per person"
+  },
+  {
+    "id": 6,
+    "title": "Mountain Lake Retreat",
+    "category": "Nature",
+    "rating": 4.8,
+    "reviews": 201,
+    "location": "Ooty, India",
+    "image": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=800",
+    "banner": "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=1200",
+    "description": "Peaceful mountain lake surrounded by lush greenery. Ideal for boating, picnics, and nature photography.",
+    "highlights": [
+      "Boating activities",
+      "Scenic views",
+      "Nature trails",
+      "Peaceful atmosphere"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+    ],
+    "price": "From $35 per person"
+  },
+  {
+    "id": 7,
+    "title": "Desert Camping",
+    "category": "Adventure",
+    "rating": 4.4,
+    "reviews": 167,
+    "location": "Rajasthan, India",
+    "image": "https://images.unsplash.com/photo-1509316785289-025b5ad70232?w=800",
+    "banner": "https://images.unsplash.com/photo-1509316785289-025b5ad70232?w=1200",
+    "description": "Spend a night under the stars in the desert. Enjoy camel rides, traditional music, and local cuisine.",
+    "highlights": [
+      "Desert camping",
+      "Camel rides",
+      "Cultural shows",
+      "Stargazing"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1509316785289-025b5ad70232?w=600",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600"
+    ],
+    "price": "From $90 per person"
+  },
+  {
+    "id": 8,
+    "title": "Waterfall Hiking Trail",
+    "category": "Outdoors",
+    "rating": 4.6,
+    "reviews": 223,
+    "location": "Kerala, India",
+    "image": "https://images.unsplash.com/photo-1509316975850-57e4bf440ee0?w=800",
+    "banner": "https://images.unsplash.com/photo-1509316975850-57e4bf440ee0?w=1200",
+    "description": "Hike through lush forests to discover stunning waterfalls. Refresh yourself in natural pools.",
+    "highlights": [
+      "Hiking trails",
+      "Waterfall views",
+      "Natural pools",
+      "Forest exploration"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1509316975850-57e4bf440ee0?w=600",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600",
+      "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600"
+    ],
+    "price": "From $55 per person"
+  },
+  {
+    "id": 9,
+    "title": "Street Food Delights",
+    "category": "Food",
+    "rating": 4.7,
+    "reviews": 345,
+    "location": "Delhi, India",
+    "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=800",
+    "banner": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=1200",
+    "description": "Explore the vibrant street food scene. Taste authentic local flavors from famous food stalls.",
+    "highlights": [
+      "Street food tours",
+      "Local vendors",
+      "Traditional recipes",
+      "Food markets"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600",
+      "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600",
+      "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=600"
+    ],
+    "price": "From $25 per person"
+  },
+  {
+    "id": 10,
+    "title": "Heritage City Walk",
+    "category": "Culture",
+    "rating": 4.8,
+    "reviews": 289,
+    "location": "Jaipur, India",
+    "image": "https://images.unsplash.com/photo-1539650116574-75c0c6d73a6e?w=800",
+    "banner": "https://images.unsplash.com/photo-1539650116574-75c0c6d73a6e?w=1200",
+    "description": "Walk through historic streets and palaces. Learn about royal history and architectural marvels.",
+    "highlights": [
+      "Historic palaces",
+      "Guided tours",
+      "Architecture",
+      "Cultural insights"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1539650116574-75c0c6d73a6e?w=600",
+      "https://images.unsplash.com/photo-1580674684081-7617fbf3d745?w=600",
+      "https://images.unsplash.com/photo-1564507592333-c60657eea523?w=600"
+    ],
+    "price": "From $40 per person"
+  },
+  {
+    "id": 11,
+    "title": "Island Paradise",
+    "category": "Water",
+    "rating": 4.9,
+    "reviews": 412,
+    "location": "Lakshadweep, India",
+    "image": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=800",
+    "banner": "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=1200",
+    "description": "Pristine islands with coral reefs and marine life. Perfect for diving, snorkeling, and relaxation.",
+    "highlights": [
+      "Coral reefs",
+      "Diving spots",
+      "Marine life",
+      "Island hopping"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1512343879784-a960bf40e7f2?w=600",
+      "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?w=600",
+      "https://images.unsplash.com/photo-1472214103451-9374bd1c798e?w=600"
+    ],
+    "price": "From $200 per person"
+  },
+  {
+    "id": 12,
+    "title": "Mountain Valley Trek",
+    "category": "Nature",
+    "rating": 4.7,
+    "reviews": 198,
+    "location": "Himachal Pradesh, India",
+    "image": "https://images.unsplash.com/photo-1464822759844-d150ad2996e3?w=800",
+    "banner": "https://images.unsplash.com/photo-1464822759844-d150ad2996e3?w=1200",
+    "description": "Trek through beautiful valleys with panoramic mountain views. Experience nature at its finest.",
+    "highlights": [
+      "Valley trekking",
+      "Mountain views",
+      "Flora and fauna",
+      "Adventure trails"
+    ],
+    "gallery": [
+      "https://images.unsplash.com/photo-1464822759844-d150ad2996e3?w=600",
+      "https://images.unsplash.com/photo-1506905925346-21bda4d32df4?w=600",
+      "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?w=600"
+    ],
+    "price": "From $110 per person"
+  }
+]
+
+

@@ -1,0 +1,253 @@
+.advanced-search-wrapper {
+  position: relative;
+  margin-bottom: 4rem;
+}
+
+.advanced-search-hero {
+  background: linear-gradient(135deg, #1e3a8a 0%, #1e40af 50%, #2563eb 100%);
+  color: #fff;
+  padding: 4rem 2rem 6rem;
+  text-align: center;
+  position: relative;
+}
+
+.advanced-hero-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 0.75rem;
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.advanced-hero-subtitle {
+  font-size: 1.2rem;
+  opacity: 0.95;
+  font-weight: 400;
+}
+
+.advanced-search-container {
+  max-width: 1000px;
+  margin: -3rem auto 0;
+  position: relative;
+  z-index: 10;
+  padding: 0 2rem;
+}
+
+.advanced-search-form {
+  background: #fff;
+  border-radius: 16px;
+  border: 3px solid #fbbf24;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  display: flex;
+  overflow: hidden;
+  align-items: stretch;
+}
+
+.search-field {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 1.25rem 1.5rem;
+  border-right: 1px solid #e5e7eb;
+  position: relative;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-field:last-of-type {
+  border-right: none;
+}
+
+.search-field:hover {
+  background-color: #f9fafb;
+}
+
+.field-icon {
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.search-field-input {
+  border: none;
+  outline: none;
+  font-size: 1rem;
+  color: #333;
+  background: transparent;
+  width: 100%;
+  cursor: text;
+  font-family: inherit;
+}
+
+.search-field-input::placeholder {
+  color: #9ca3af;
+}
+
+.date-inputs {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  width: 100%;
+}
+
+.date-input {
+  flex: 1;
+  min-width: 0;
+}
+
+.date-separator {
+  color: #9ca3af;
+  font-weight: 500;
+}
+
+.guests-field {
+  position: relative;
+}
+
+.guests-display {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  color: #333;
+  font-size: 1rem;
+}
+
+.dropdown-chevron {
+  color: #6b7280;
+  flex-shrink: 0;
+}
+
+.guests-dropdown {
+  position: absolute;
+  top: calc(100% + 0.5rem);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+  padding: 1rem;
+  z-index: 1000;
+  border: 1px solid #e5e7eb;
+}
+
+.guests-option {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.guests-option:last-child {
+  border-bottom: none;
+}
+
+.guests-option span:first-child {
+  color: #333;
+  font-weight: 500;
+}
+
+.guests-controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.guests-controls button {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #d1d5db;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1.2rem;
+  color: #2563eb;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.2s;
+}
+
+.guests-controls button:hover {
+  background: #f3f4f6;
+  border-color: #2563eb;
+}
+
+.guests-controls button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.guests-controls span {
+  min-width: 30px;
+  text-align: center;
+  font-weight: 600;
+  color: #333;
+}
+
+.search-button {
+  background: linear-gradient(135deg, #2563eb 0%, #1e40af 100%);
+  color: #fff;
+  border: none;
+  padding: 1.25rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+  white-space: nowrap;
+  font-family: inherit;
+}
+
+.search-button:hover {
+  background: linear-gradient(135deg, #1e40af 0%, #1e3a8a 100%);
+  transform: scale(1.02);
+}
+
+.search-button:active {
+  transform: scale(0.98);
+}
+
+@media (max-width: 968px) {
+  .advanced-search-form {
+    flex-direction: column;
+  }
+
+  .search-field {
+    border-right: none;
+    border-bottom: 1px solid #e5e7eb;
+  }
+
+  .search-field:last-of-type {
+    border-bottom: none;
+  }
+
+  .search-button {
+    width: 100%;
+    padding: 1rem;
+  }
+
+  .advanced-hero-title {
+    font-size: 2rem;
+  }
+
+  .advanced-hero-subtitle {
+    font-size: 1rem;
+  }
+
+  .advanced-search-container {
+    padding: 0 1rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .date-inputs {
+    flex-direction: column;
+    gap: 0.25rem;
+  }
+
+  .date-separator {
+    display: none;
+  }
+}
+
+
